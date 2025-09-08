@@ -12,7 +12,7 @@
 using namespace std;
 int main() {
     
-    //Hellow professor I wrote one program rather than multiple individual ones but labeled each section of code with which part it is for !
+    //Hello professor I wrote one program rather than multiple individual ones but labeled each section of code with which part it is for !
     
     cout << "part 1: assignment and dereferencing\n";
     int a = 444;
